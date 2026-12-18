@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/ConsoleApp/ConsoleApp.csproj" Id="01960990-7e04-4dc3-8e2d-4ae0160f3765" />
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/DataAccessLayer/DataAccessLayer.csproj" Id="cd06d899-d227-4ddc-8d8b-7f4fd6200215" />
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/Database/Database.csproj" Id="32329bf3-1af8-40a7-bdfc-6f8601e23ac2" />
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/Model/Model.csproj" Id="73a37902-93e8-431e-8a39-dd1cbc4eb203" />
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/Presenter/Presenter.csproj" Id="5071bb8d-b8b4-4c5c-a21f-1bb39d5400f7" />
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/Shared/Shared.csproj" Id="845b83e4-ef26-48fa-9496-caf9b4b1a22a" />
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/WindowsFormsApp/WindowsFormsApp.csproj" Id="51c486a8-fe28-4e59-902e-2a59ebf1dda1" />
+  <Project Path="D:/Files/Just Files/Работы по вузу/Архитектура/AIS_1/WpfApp/WpfApp.csproj" Id="c98debd7-d91d-4b99-a119-b40313b71540" />
+  <Project Path="ViewModel/ViewModel.csproj" Id="395cac5e-2ca2-45c3-a8fc-d7d3f05589bc" />
+</Solution>
